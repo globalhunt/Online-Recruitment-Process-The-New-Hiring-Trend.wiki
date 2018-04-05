@@ -1,0 +1,14 @@
+![https://www.globalhunt.in/recruitment-process.html](https://www.appliview.com/blog/wp-content/uploads/2018/02/Benefits-of-Social-Recruiting-and-Staffing-Software.jpg)
+The simplify the HR process internally many online recruitment process is emerging as a new trend where the key components such as joining formalities, offer letter, contract signing, salary slips, handling HR queries are being transferred into online solutions to ease out the process. The online recruitment process is much faster and is better to maintain records.
+
+Online [Recruitment Process](https://www.globalhunt.in/recruitment-process.html) is also becoming quite popular these days. Recruitment agencies understand the demands and needs of a particular job profile and interview candidates on the basis of their experience and qualifications involving technologies online. The various advantages of online recruitment are as follows;
+
+* **Increases Efficiency-** Online recruiting offer a large variety of tools like pre-employment screening and personality assessments to select the right kind of candidates who will not only be absolutely apt for the particular job profile but will also match the work culture of the organization.
+
+* **Reaches to a wider audience-** A very important advantage of online recruitment is reaches to a wider audience. Employers can also easily contact the candidates by using pro-sites. These sites are not restricted by geographical boundaries. Career sites are always on top when job seekers start searching for jobs.
+
+* **It minimizes the hiring cost-** Another very vital benefit of hiring candidates online is it minimizes the hiring costs. Job posting is now inexpensive then before. Job portals allow the companies to post about vacancies at a much lower rate. Thus, online recruitment minimizes the hiring costs. It not only reaches a wider audience but also files records electronically and provides selection tools electronically.
+
+* **It saves time-** Another primary advantage of hiring candidates online is it saves time and energy. Candidates upload their resumes on the online job portal sites and the employers contact the candidates by short listing their resumes. This not only saves them the unnecessary time they have to spend in interviewing all the candidates who come for the interview, even if they are not fit for the job. Short listing the candidates on the basis of resumes allow the organization to interview only those candidates they consider apt for the job profile. Taking interviews online saves time and energy of both the employees and employers.
+
+The online hiring process has positively transformed the recruitment industry and has turned out to be beneficial for both the employers and the employees. It not only saves time and energy but is also effective in nature. So next time you hire employees for your organization, try using the online hiring process.
